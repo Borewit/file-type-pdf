@@ -6,8 +6,8 @@ import {open} from 'node:fs/promises';
 import {dirname, join} from "node:path";
 import {fileURLToPath} from "node:url";
 
-import initDebug from 'debug';
-const debug = initDebug('tokenizer:inflate:s3');
+import { createDebug } from 'obug';
+const debug = createDebug('tokenizer:inflate:s3');
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const fixturePath = join(__dirname, 'fixture');

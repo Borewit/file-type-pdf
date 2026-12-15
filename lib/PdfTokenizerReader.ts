@@ -1,5 +1,5 @@
 // PdfTokenizerReader.ts
-import createDebug from 'debug';
+import { createDebug } from 'obug';
 import type {ITokenizer, IReadChunkOptions} from "strtok3";
 
 const readerDebug = createDebug('file-type:pdf:reader');

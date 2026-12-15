@@ -1,4 +1,4 @@
-import createDebug from 'debug';
+import { createDebug } from 'obug';
 import sax from 'sax';
 import type {ITokenizer} from 'strtok3';
 import type {Detector, FileTypeResult} from 'file-type';
